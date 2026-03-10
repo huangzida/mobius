@@ -4,6 +4,8 @@ A high-performance 3D Möbius strip background effect built with OGL and Vue.
 
 [English](./README.md) | [简体中文](./README_CN.md)
 
+[Live Demo](https://huangzida.github.io/mobius/)
+
 ## Functional Modules
 
 - Core rendering engine with a single-sided Möbius strip mesh and animated warp deformation.
