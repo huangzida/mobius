@@ -1,0 +1,35 @@
+{
+  "tabs": {
+    "basic": "Basic",
+    "geometry": "Geometry",
+    "particles": "Particles",
+    "lighting": "Lighting"
+  },
+  "labels": {
+    "rotationSpeed": "Rotation Speed",
+    "particleSpeed": "Particle Speed",
+    "timeSpeed": "Time Speed",
+    "color1": "Primary Color",
+    "color2": "Secondary Color",
+    "particleColor": "Particle Color",
+    "radius": "Strip Radius",
+    "width": "Strip Width",
+    "segments": "Mesh Density",
+    "warpAmount": "Wave Strength",
+    "warpFrequency": "Wave Frequency",
+    "warpSpeed": "Wave Speed",
+    "particleCount": "Particle Count",
+    "particleSize": "Particle Size",
+    "trailLength": "Trail Length",
+    "flowPattern": "Flow Pattern",
+    "glowIntensity": "Glow Intensity",
+    "ambient": "Ambient Light",
+    "wireframe": "Show Wireframe",
+    "wireframeGlow": "Wireframe Glow"
+  },
+  "flowPatterns": {
+    "forward": "Forward",
+    "reverse": "Reverse",
+    "bidirectional": "Bidirectional"
+  }
+}

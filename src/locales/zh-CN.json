@@ -1,0 +1,35 @@
+{
+  "tabs": {
+    "basic": "基础",
+    "geometry": "几何",
+    "particles": "粒子",
+    "lighting": "光照"
+  },
+  "labels": {
+    "rotationSpeed": "旋转速度",
+    "particleSpeed": "粒子速度",
+    "timeSpeed": "时间速度",
+    "color1": "主色调",
+    "color2": "次色调",
+    "particleColor": "粒子颜色",
+    "radius": "环半径",
+    "width": "环宽度",
+    "segments": "网格密度",
+    "warpAmount": "波纹强度",
+    "warpFrequency": "波纹频率",
+    "warpSpeed": "波纹速度",
+    "particleCount": "粒子数量",
+    "particleSize": "粒子大小",
+    "trailLength": "拖尾长度",
+    "flowPattern": "流动模式",
+    "glowIntensity": "发光强度",
+    "ambient": "环境光",
+    "wireframe": "显示网格",
+    "wireframeGlow": "网格发光"
+  },
+  "flowPatterns": {
+    "forward": "正向",
+    "reverse": "反向",
+    "bidirectional": "双向"
+  }
+}
